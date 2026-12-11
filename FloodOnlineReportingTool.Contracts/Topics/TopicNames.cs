@@ -14,6 +14,7 @@ public static class TopicNames
     public const string FloodReportSourceUpdated = "floodreport-source-updated";
     public const string FloodReportSourceDeleted = "floodreport-source-deleted";
     public const string FloodReportSourceVerifyContact = "floodreport-source-verify-contact";
+    public const string FloodReportSourceStatusUpdateRequested = "floodreport-source-status-update-requested";
 
     // Flood Event contracts
     public const string FloodEventCreated = "floodevent-created";
