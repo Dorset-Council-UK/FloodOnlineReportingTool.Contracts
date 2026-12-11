@@ -8,6 +8,7 @@ public static class TopicNames
     public const string FloodReportUpdated = "floodreport-updated";
     public const string FloodReportDeleted = "floodreport-deleted";
     public const string FloodReportExtraInfoRequest = "floodreport-extra-info-request";
+    public const string FloodReportStatusUpdateRequested = "floodreport-status-update-requested";
 
     // Flood Report Source contracts
     public const string FloodReportSourceCreated = "floodreport-source-created";
