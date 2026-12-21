@@ -7,5 +7,5 @@ namespace FloodOnlineReportingTool.Contracts;
 /// </summary>
 public record FloodReportSourceDeleted(
     string Reference,
-    Organisation Organisation
+    Customer Organisation
 );

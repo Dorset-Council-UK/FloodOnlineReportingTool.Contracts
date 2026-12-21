@@ -8,5 +8,5 @@ namespace FloodOnlineReportingTool.Contracts;
 public record FloodReportExtraInfoRequest(
     string Reference,
     DateTimeOffset TriggeredUtc,
-    Organisation Organisation
+    Customer Organisation
 );

@@ -5,7 +5,7 @@ using System.Text;
 namespace FloodOnlineReportingTool.Contracts.Shared;
 
 [Flags]
-public enum Organisation
+public enum Customer
 {
     EnvironmentAgency = 1 << 0,
     DorsetCouncil = 1 << 1,

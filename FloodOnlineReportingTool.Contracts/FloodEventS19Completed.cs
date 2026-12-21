@@ -24,5 +24,5 @@ public record FloodEventS19Completed
     public required bool RegisteredWithFloodline { get; init; }
     public bool ReceivedFloodlineWarningInTime { get; init; }
     public required bool ReceivedOtherWarnings { get; init; }
-    public required Organisation Organisation { get; init; }
+    public required Customer Organisation { get; init; }
 }

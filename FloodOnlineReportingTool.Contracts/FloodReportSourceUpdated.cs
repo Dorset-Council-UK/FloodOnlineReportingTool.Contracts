@@ -15,5 +15,5 @@ public record FloodReportSourceUpdated
     EligibilityCheckRecord? EligibilityCheckRecord,
     IReadOnlyCollection<FloodEventActionRequest> ActionStatusUpdates,
     Guid? Id,
-    Organisation Organisation
+    Customer Organisation
 );

@@ -14,5 +14,5 @@ public record FloodReportCreated(
     double Northing,
     bool HasContacts,
     IReadOnlyCollection<ContactRecordType> ContactRecordTypes,
-    Organisation Organisation
+    Customer Organisation
 );

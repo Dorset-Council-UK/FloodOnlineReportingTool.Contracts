@@ -8,5 +8,5 @@ namespace FloodOnlineReportingTool.Contracts;
 public record FloodReportDeleted(
     Guid Id,
     string Reference,
-    Organisation Organisation
+    Customer Organisation
 );

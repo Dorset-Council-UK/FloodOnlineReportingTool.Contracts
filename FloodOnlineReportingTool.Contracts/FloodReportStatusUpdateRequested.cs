@@ -12,5 +12,5 @@ public record FloodReportStatusUpdateRequested(
     Guid RequestedRecordStatusId,
     DateTimeOffset RequestedUtc,
     string RequestedBy,
-    Organisation Organisation
+    Customer Organisation
 );

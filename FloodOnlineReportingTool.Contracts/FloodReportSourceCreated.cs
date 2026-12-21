@@ -22,5 +22,5 @@ public record FloodReportSourceCreated(
     bool HasInvestigation,
     bool HasContacts,
     IReadOnlyCollection<ContactRecordType> ContactRecordTypes,
-    Organisation Organisation
+    Customer Organisation
 );

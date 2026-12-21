@@ -19,5 +19,5 @@ public record FloodEventCreated(
     IReadOnlyCollection<Guid> Organisations,
     IReadOnlyCollection<Guid> StatusFilter,
     IReadOnlyCollection<string> LinkedFloodReports,
-    Organisation Organisation
+    Customer Organisation
 );
