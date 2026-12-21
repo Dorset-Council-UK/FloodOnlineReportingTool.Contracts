@@ -1,4 +1,6 @@
-﻿namespace FloodOnlineReportingTool.Contracts;
+﻿using FloodOnlineReportingTool.Contracts.Shared;
+
+namespace FloodOnlineReportingTool.Contracts;
 
 /// <summary>
 /// Flood event created contract using an immutable record.
@@ -16,5 +18,6 @@ public record FloodEventCreated(
     IReadOnlyCollection<Guid> FloodCauses,
     IReadOnlyCollection<Guid> Organisations,
     IReadOnlyCollection<Guid> StatusFilter,
-    IReadOnlyCollection<string> LinkedFloodReports
+    IReadOnlyCollection<string> LinkedFloodReports,
+    Customer Customer
 );
