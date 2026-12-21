@@ -1,4 +1,6 @@
-﻿namespace FloodOnlineReportingTool.Contracts;
+﻿using FloodOnlineReportingTool.Contracts.Shared;
+
+namespace FloodOnlineReportingTool.Contracts;
 
 /// <summary>
 /// Flood report source status update requested contract using an immutable record.
@@ -9,5 +11,6 @@ public record FloodReportSourceStatusUpdateRequested(
     string SourceReference,
     Guid CurrentSourceStatusId,
     Guid RequestedSourceStatusId,
-    DateTimeOffset RequestedUtc
+    DateTimeOffset RequestedUtc,
+    Organisation Organisation
 );

@@ -21,5 +21,6 @@ public record FloodReportSourceCreated(
     EligibilityCheckRecord EligibilityCheckRecord,
     bool HasInvestigation,
     bool HasContacts,
-    IReadOnlyCollection<ContactRecordType> ContactRecordTypes
+    IReadOnlyCollection<ContactRecordType> ContactRecordTypes,
+    Organisation Organisation
 );
