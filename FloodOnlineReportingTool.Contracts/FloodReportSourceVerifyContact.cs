@@ -7,5 +7,5 @@ namespace FloodOnlineReportingTool.Contracts;
 /// </summary>
 public record FloodReportSourceVerifyContact(
     Guid SubscribeRecordId,
-    Customer Organisation
+    Customer Customer
 );

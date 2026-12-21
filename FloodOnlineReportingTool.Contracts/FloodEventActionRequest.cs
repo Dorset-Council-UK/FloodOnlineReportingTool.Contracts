@@ -30,5 +30,5 @@ public record FloodEventActionRequest
     IReadOnlyCollection<ContactRecordType> ContactRecordTypes,
     string? ActionRequestMessageId,
     string? ActionRequestMessage,
-    Customer Organisation
+    Customer Customer
 );

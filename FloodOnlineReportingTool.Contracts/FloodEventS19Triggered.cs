@@ -8,5 +8,5 @@ namespace FloodOnlineReportingTool.Contracts;
 public record FloodEventS19Triggered(
     string Reference,
     DateTimeOffset TriggeredUtc,
-    Customer Organisation
+    Customer Customer
 );

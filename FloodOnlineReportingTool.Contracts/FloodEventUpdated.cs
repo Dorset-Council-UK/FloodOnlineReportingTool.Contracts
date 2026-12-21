@@ -20,5 +20,5 @@ public record FloodEventUpdated(
     IReadOnlyCollection<Guid>? StatusFilter,
     IReadOnlyCollection<string>? LinkedFloodReports,
     Guid? Id,
-    Customer Organisation
+    Customer Customer
 );
