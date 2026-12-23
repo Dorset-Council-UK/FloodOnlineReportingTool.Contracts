@@ -1,4 +1,5 @@
-﻿using FloodOnlineReportingTool.Contracts.Shared.Models;
+﻿using FloodOnlineReportingTool.Contracts.Shared;
+using FloodOnlineReportingTool.Contracts.Shared.Models;
 
 namespace FloodOnlineReportingTool.Contracts;
 
@@ -13,5 +14,6 @@ public record FloodReportSourceUpdated
     Guid RecordStatusUpdate,
     EligibilityCheckRecord? EligibilityCheckRecord,
     IReadOnlyCollection<FloodEventActionRequest> ActionStatusUpdates,
-    Guid? Id
+    Guid? Id,
+    Customer Customer
 );

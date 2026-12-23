@@ -1,4 +1,6 @@
-﻿namespace FloodOnlineReportingTool.Contracts;
+﻿using FloodOnlineReportingTool.Contracts.Shared;
+
+namespace FloodOnlineReportingTool.Contracts;
 
 /// <summary>
 /// TODO : This contract doesn't seem to be what it should be. This should be a message to indicate that a flood event section 19 report has been completed, but it contains a lot of properties that are not relevant to the flood event itself.
@@ -22,4 +24,5 @@ public record FloodEventS19Completed
     public required bool RegisteredWithFloodline { get; init; }
     public bool ReceivedFloodlineWarningInTime { get; init; }
     public required bool ReceivedOtherWarnings { get; init; }
+    public required Customer Customer { get; init; }
 }

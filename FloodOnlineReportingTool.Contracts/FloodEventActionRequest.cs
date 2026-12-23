@@ -29,5 +29,6 @@ public record FloodEventActionRequest
     Guid ActionRequestId,
     IReadOnlyCollection<ContactRecordType> ContactRecordTypes,
     string? ActionRequestMessageId,
-    string? ActionRequestMessage
+    string? ActionRequestMessage,
+    Customer Customer
 );

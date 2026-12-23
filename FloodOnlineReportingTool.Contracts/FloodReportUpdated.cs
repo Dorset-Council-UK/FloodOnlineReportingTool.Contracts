@@ -16,5 +16,6 @@ public record FloodReportUpdated(
     bool HasInvestigation,
     bool HasContacts,
     IReadOnlyCollection<ContactRecordType> ContactRecordTypes,
-    Guid? Id
+    Guid? Id,
+    Customer Customer
 );
